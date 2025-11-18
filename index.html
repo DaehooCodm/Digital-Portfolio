@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Digital Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      height: 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.95;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #023e8a;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd60a;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .avatar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 200px;
+      height: 200px;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h2 {
+      color: #0077b6;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    p {
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    .projects, .certificates {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      background: #f0f0f0;
+    }
+
+    /* YouTube Video Section */
+    .video-container {
+      position: relative;
+      padding-bottom: 45%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      margin-top: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    footer {
+      background-color: #023e8a;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 80px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6em;
+      }
+
+      header p {
+        font-size: 0.9em;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>My Digital Portfolio</h1>
+    <p>Welcome to my personal webpage for CP100, showcasing my IT skills, projects, and achievements.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#video">Video</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#reflection">Reflection</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="avatar">
+      <img src="https://i.imgur.com/0SL5I9n.png" alt="My photo">
+    </div>
+    <p>Hi! I'm Aylmer Sinohin, an IT student who enjoys learning programming and web design. This portfolio showcases my projects and certificates as I continue developing my skills in computing and technology.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card" style="margin: 0 auto;">
+        
+        <h3>Gym Progress Logger</h3>
+        <p>The Gym Progress Logger is a program that helps users to record and monitor their daily workout activities. The system allows users to input the exercise name, number of sets,repetitions, or duration. It stores the data and calculates total progress for the week. Users can view their workout history, delete incorrect entries, and track how consistent they’ve been with their fitness goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>Videos</h2>
+    <p>Here are two YouTube videos — one for relaxation and one for learning.</p>
+    <div class="video-grid">
+      <div>
+        <h3>Relaxing LoFi Music</h3>
+        <div class="video-container">
+          <iframe 
+            src="https://www.youtube.com/embed/f02mOEt11OQ" 
+            title="LoFi Coding Music"
+            frameborder="0" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div>
+        <h3>Learning HTML & CSS for Beginners</h3>
+        <div class="video-container">
+          <iframe 
+            src="https://www.youtube.com/embed/mU6anWqZJcc"
+            title="HTML & CSS Tutorial"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Coursera Certificates</h2>
+    <div class="certificates">
+      <div class="card">
+        <img src="https://i.imgur.com/CmJXjsx.jpeg" alt="Foundations of Computer Hardware and Storage">
+        <h3>Foundations of Computer Hardware and Storage</h3>
+        <p>Learned about the essential components of computer systems, how hardware interacts with software, and the fundamentals of data storage.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://i.imgur.com/Jr4ziLd.jpeg" alt="AI Ethics, Responsible Use, and Creativity">
+        <h3>AI Ethics, Responsible Use, and Creativity</h3>
+        <p>Explored ethical frameworks for artificial intelligence, responsible innovation practices, and creative applications aligned with human values.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://i.imgur.com/88v0gcH.jpeg" alt="Programming for Everybody (Getting Started with Python)">
+        <h3>Programming for Everybody (Getting Started with Python)</h3>
+        <p>Gained foundational Python programming skills, including loops, conditionals, and problem-solving techniques for beginners.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://i.imgur.com/AgeJSkz.jpeg" alt="Build a Webpage with HTML and CSS">
+        <h3>Build a Webpage with HTML and CSS</h3>
+        <p>Developed skills in HTML and CSS to create responsive and accessible web pages from scratch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reflection">
+    <h2>Reflection</h2>
+    <p>Creating this digital portfolio helped me understand the fundamentals of web development — from structure and layout to design and interactivity. It represents my journey as an IT student and how I continue to grow by applying what I learn.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 My Digital Portfolio | Designed for CP100 Final Project</p>
+  </footer>
+</body>
+</html>
